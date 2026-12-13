@@ -6,6 +6,7 @@ stwrbucks
 
 #Ev & yapı
 ampul
+batarya kartuşu
 elektrik süpürgesi, amazon
 ev malzemesi
 ev muhtelif
@@ -13,6 +14,7 @@ ev muhtelif, amazon
 ev yapı
 kek kalıbı
 kırtasiye
+lavabo sifonu
 milyoncu
 silikon
 üçlü priz
@@ -25,6 +27,7 @@ sağlık
 #Araç
 Clio Kasko
 Clio Sigorta
+periyodik bakım
 
 #Kişisel bakım
 online
